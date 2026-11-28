@@ -1,5 +1,3 @@
-# Some Files #
-###################
 nbproject/
 build/
 *.class
@@ -8,3 +6,4 @@ build/
 /javadoc/
 .settings
 .vscode/
+target/
